@@ -160,7 +160,7 @@ ARCHITECTURE.md del Simulador Mundial 2026 como fuente de verdad.
 Revisá el siguiente workflow de GitHub Actions:
 
 --- WORKFLOW ---
-[PEGAR AQUÍ EL CONTENIDO DE .github/workflows/ci.yml]
+[https://raw.githubusercontent.com/dhdgcmfdm140601-hub/simulador-mundial-clase7/main/.github/workflows/ci.yml]
 --- FIN DEL WORKFLOW ---
 
 Verificá que el workflow es consistente con estos datos reales del proyecto:
